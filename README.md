@@ -11,9 +11,7 @@
 <a href="https://www.linkedin.com/in/marcelo-meloni-0b7372304/" target="_blank">
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="32" alt="LinkedIn" />
 </a>
-<a href="http://x.com/4i20zozo" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&style=for-the-badge" height="32" alt="X (Twitter)" />
-</a>
+
 <a href="https://www.instagram.com/marcelomeloni_/" target="_blank">
   <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="32" alt="Instagram" />
 </a>
